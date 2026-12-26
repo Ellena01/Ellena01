@@ -396,6 +396,7 @@
 <rect x="832" y="107" width="12" height="12" rx="2.5" fill="#1B0E15"></rect>
 <rect x="832" y="122" width="12" height="12" rx="2.5" fill="#1B0E15"></rect>
 <rect x="832" y="137" width="12" height="12" rx="2.5" fill="#FF2A85"><title>2026-12-25: 33 contributions</title></rect>
+<rect x="832" y="152" width="12" height="12" rx="2.5" fill="#1B0E15"></rect>
 <text x="34" y="193" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1" fill="#8C6B79">LESS</text>
 <rect x="70" y="184" width="11" height="11" rx="2.5" fill="#1B0E15"/>
 <rect x="86" y="184" width="11" height="11" rx="2.5" fill="#451126"/>
@@ -406,23 +407,23 @@
 <text x="872" y="193" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1" fill="#8C6B79">28 ACTIVE DAYS · LONGEST STREAK 4 DAYS · BUSIEST DAY 33 (25 Dec 2026)</text>
 <line x1="28" y1="203" x2="872" y2="203" stroke="#451126" stroke-width="1"/>
 <text x="28" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2" fill="#B34A76">LANGUAGE MIX · BYTES ACROSS 7 SELF-AUTHORED REPOSITORIES</text>
-<rect x="28.00" y="231" width="707.25" height="14" rx="2" fill="#FF2A85"><title>TypeScript 83.8%</title></rect>
-<rect x="735.25" y="231" width="62.14" height="14" rx="2" fill="#C2446F"><title>Python 7.4%</title></rect>
-<rect x="797.40" y="231" width="29.98" height="14" rx="2" fill="#8E2E52"><title>PLpgSQL 3.6%</title></rect>
-<rect x="827.38" y="231" width="21.96" height="14" rx="2" fill="#61193A"><title>CSS 2.6%</title></rect>
-<rect x="849.33" y="231" width="14.84" height="14" rx="2" fill="#3E1027"><title>JavaScript 1.8%</title></rect>
-<rect x="864.18" y="231" width="7.82" height="14" rx="2" fill="#2A0A1A"><title>Other 0.9%</title></rect>
+<rect x="28.00" y="231" width="697.13" height="14" rx="2" fill="#FF2A85"><title>TypeScript 82.6%</title></rect>
+<rect x="725.13" y="231" width="58.63" height="14" rx="2" fill="#C2446F"><title>Python 6.9%</title></rect>
+<rect x="783.76" y="231" width="42.66" height="14" rx="2" fill="#8E2E52"><title>PLpgSQL 5.1%</title></rect>
+<rect x="826.42" y="231" width="20.74" height="14" rx="2" fill="#61193A"><title>CSS 2.5%</title></rect>
+<rect x="847.16" y="231" width="17.46" height="14" rx="2" fill="#3E1027"><title>JavaScript 2.1%</title></rect>
+<rect x="864.62" y="231" width="7.38" height="14" rx="2" fill="#2A0A1A"><title>Other 0.9%</title></rect>
 <rect x="28.0" y="257" width="8" height="8" rx="2" fill="#FF2A85"/>
-<text x="41.0" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">TypeScript 83.8%</text>
+<text x="41.0" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">TypeScript 82.6%</text>
 <rect x="163.6" y="257" width="8" height="8" rx="2" fill="#C2446F"/>
-<text x="176.6" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">Python 7.4%</text>
+<text x="176.6" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">Python 6.9%</text>
 <rect x="266.2" y="257" width="8" height="8" rx="2" fill="#8E2E52"/>
-<text x="279.2" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">PLpgSQL 3.6%</text>
+<text x="279.2" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">PLpgSQL 5.1%</text>
 <rect x="375.4" y="257" width="8" height="8" rx="2" fill="#61193A"/>
-<text x="388.4" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">CSS 2.6%</text>
+<text x="388.4" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">CSS 2.5%</text>
 <rect x="458.2" y="257" width="8" height="8" rx="2" fill="#3E1027"/>
-<text x="471.2" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">JavaScript 1.8%</text>
+<text x="471.2" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">JavaScript 2.1%</text>
 <rect x="587.2" y="257" width="8" height="8" rx="2" fill="#2A0A1A"/>
 <text x="600.2" y="265" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#C9D1D9">Other 0.9%</text>
-<text x="872" y="300" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.2" fill="#8C6B79">FORKS AND COURSE CLONES EXCLUDED · SNAPSHOT 25 Dec 2026</text>
+<text x="872" y="300" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.2" fill="#8C6B79">FORKS AND COURSE CLONES EXCLUDED · SNAPSHOT 26 Dec 2026</text>
 </svg>
